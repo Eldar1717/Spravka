@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1>Система мониторинга готовности справок</h1>
+        <p>Закажите справку и отслеживайте её статус в реальном времени</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('order_certificate') }}" class="btn btn-primary">Заказать справку</a>
+            <a href="{{ url_for('student_dashboard') }}" class="btn btn-secondary">Мои справки</a>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <h3>📋 Заказ справок</h3>
+        <p>Студенты могут легко заказать необходимые справки, указав все необходимые данные</p>
+    </div>
+    <div class="feature-card">
+        <h3>⚡ Статус готовности</h3>
+        <p>Отслеживайте статус справки в реальном времени: "в работе" или "готово"</p>
+    </div>
+    <div class="feature-card">
+        <h3>🔍 Мониторинг</h3>
+        <p>Секретари могут управлять статусами справок и отслеживать все заказы</p>
+    </div>
+</div>
+{% endblock %}
